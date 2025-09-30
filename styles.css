@@ -1,0 +1,20 @@
+h1 {
+  text-decoration: underline;
+}
+Button {
+  background-color: red;
+  color: white;
+  font-size: 20px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+button:hover {
+  background-color: darkred;
+}
+body {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background-color: black; 
+  color: white; 
